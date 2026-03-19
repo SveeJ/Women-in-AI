@@ -23,6 +23,6 @@
     "dotenv": "^8.2.0",
     "mongodb": "^3.6.3",
     "node-fetch": "^2.6.1",
-    "socket.io": "^3.0.5"
+    "socket.io": "^4.8.3"
   }
 }
